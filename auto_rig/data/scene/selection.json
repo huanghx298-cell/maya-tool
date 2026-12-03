@@ -1,0 +1,560 @@
+{
+    "ue5_skeleton": {
+        "Main Mesh_00": [
+            "|Group|Mesh|witcher_lp_7",
+            "|Group|Mesh|witcher_lp_6",
+            "|Group|Mesh|witcher_lp_5",
+            "|Group|Mesh|witcher_lp_3",
+            "|Group|Mesh|witcher_lp_1",
+            "|Group|Mesh|witcher_lp_head",
+            "|Group|Mesh|witcher_lp_hair"
+        ],
+        "scale": 1.0826171718522914,
+        "Arm_00": [
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r"
+        ],
+        "Hand_00": [
+            [
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|pinky_metacarpal_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|pinky_metacarpal_r|pinky_01_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|pinky_metacarpal_r|pinky_01_r|pinky_02_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|pinky_metacarpal_r|pinky_01_r|pinky_02_r|pinky_03_r"
+            ],
+            [
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|ring_metacarpal_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|ring_metacarpal_r|ring_01_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|ring_metacarpal_r|ring_01_r|ring_02_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|ring_metacarpal_r|ring_01_r|ring_02_r|ring_03_r"
+            ],
+            [
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|middle_metacarpal_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|middle_metacarpal_r|middle_01_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|middle_metacarpal_r|middle_01_r|middle_02_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|middle_metacarpal_r|middle_01_r|middle_02_r|middle_03_r"
+            ],
+            [
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|index_metacarpal_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|index_metacarpal_r|index_01_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|index_metacarpal_r|index_01_r|index_02_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|index_metacarpal_r|index_01_r|index_02_r|index_03_r"
+            ],
+            [
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|thumb_01_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|thumb_01_r|thumb_02_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|thumb_01_r|thumb_02_r|thumb_03_r"
+            ]
+        ],
+        "Leg_00": [
+            "|Group|Skeleton|DeformJoints|pelvis|thigh_r",
+            "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r",
+            "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r|foot_r"
+        ],
+        "Foot_00": [
+            "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r|foot_r",
+            "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r|foot_r|ball_r"
+        ],
+        "Spine_00": [
+            "|Group|Skeleton|DeformJoints|pelvis",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04"
+        ],
+        "Neck_00": [
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|neck_01",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|neck_01|neck_02",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|neck_01|neck_02|head"
+        ],
+        "ctrls": {
+            "fk": {
+                "root": [
+                    "|Group|Controls|RootSystem|RootCtrl"
+                ],
+                "Arm_00": [
+                    [
+                        "|Group|Controls|FkSystem|clavicle_r_FkCtrl",
+                        "|Group|Controls|FkSystem|clavicle_r_FkCtrl|upperarm_r_FkCtrl",
+                        "|Group|Controls|FkSystem|clavicle_r_FkCtrl|upperarm_r_FkCtrl|lowerarm_r_FkCtrl",
+                        "|Group|Controls|FkSystem|clavicle_r_FkCtrl|upperarm_r_FkCtrl|lowerarm_r_FkCtrl|hand_r_FkCtrl"
+                    ],
+                    [
+                        "|Group|Controls|FkSystem|clavicle_l_FkCtrl",
+                        "|Group|Controls|FkSystem|clavicle_l_FkCtrl|upperarm_l_FkCtrl",
+                        "|Group|Controls|FkSystem|clavicle_l_FkCtrl|upperarm_l_FkCtrl|lowerarm_l_FkCtrl",
+                        "|Group|Controls|FkSystem|clavicle_l_FkCtrl|upperarm_l_FkCtrl|lowerarm_l_FkCtrl|hand_l_FkCtrl"
+                    ]
+                ],
+                "Hand_00": [
+                    [
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|pinky_01_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|pinky_01_r_FkCtrl|pinky_02_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|pinky_01_r_FkCtrl|pinky_02_r_FkCtrl|pinky_03_r_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|ring_01_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|ring_01_r_FkCtrl|ring_02_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|ring_01_r_FkCtrl|ring_02_r_FkCtrl|ring_03_r_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|middle_01_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|middle_01_r_FkCtrl|middle_02_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|middle_01_r_FkCtrl|middle_02_r_FkCtrl|middle_03_r_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|index_01_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|index_01_r_FkCtrl|index_02_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|index_01_r_FkCtrl|index_02_r_FkCtrl|index_03_r_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|thumb_01_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|thumb_01_r_FkCtrl|thumb_02_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|thumb_01_r_FkCtrl|thumb_02_r_FkCtrl|thumb_03_r_FkCtrl"
+                        ]
+                    ],
+                    [
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|pinky_01_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|pinky_01_l_FkCtrl|pinky_02_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|pinky_01_l_FkCtrl|pinky_02_l_FkCtrl|pinky_03_l_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|ring_01_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|ring_01_l_FkCtrl|ring_02_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|ring_01_l_FkCtrl|ring_02_l_FkCtrl|ring_03_l_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|middle_01_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|middle_01_l_FkCtrl|middle_02_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|middle_01_l_FkCtrl|middle_02_l_FkCtrl|middle_03_l_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|index_01_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|index_01_l_FkCtrl|index_02_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|index_01_l_FkCtrl|index_02_l_FkCtrl|index_03_l_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|thumb_01_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|thumb_01_l_FkCtrl|thumb_02_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|thumb_01_l_FkCtrl|thumb_02_l_FkCtrl|thumb_03_l_FkCtrl"
+                        ]
+                    ]
+                ],
+                "Leg_00": [
+                    [
+                        "|Group|Controls|FkSystem|thigh_r_FkCtrl",
+                        "|Group|Controls|FkSystem|thigh_r_FkCtrl|calf_r_FkCtrl",
+                        "|Group|Controls|FkSystem|thigh_r_FkCtrl|calf_r_FkCtrl|foot_r_FkCtrl"
+                    ],
+                    [
+                        "|Group|Controls|FkSystem|thigh_l_FkCtrl",
+                        "|Group|Controls|FkSystem|thigh_l_FkCtrl|calf_l_FkCtrl",
+                        "|Group|Controls|FkSystem|thigh_l_FkCtrl|calf_l_FkCtrl|foot_l_FkCtrl"
+                    ]
+                ],
+                "Spine_00": [
+                    [
+                        "|Group|Controls|FkSystem|pelvis_FkCtrl",
+                        "|Group|Controls|FkSystem|pelvis_FkCtrl|spine_01_FkCtrl",
+                        "|Group|Controls|FkSystem|pelvis_FkCtrl|spine_01_FkCtrl|spine_02_FkCtrl",
+                        "|Group|Controls|FkSystem|pelvis_FkCtrl|spine_01_FkCtrl|spine_02_FkCtrl|spine_03_FkCtrl",
+                        "|Group|Controls|FkSystem|pelvis_FkCtrl|spine_01_FkCtrl|spine_02_FkCtrl|spine_03_FkCtrl|spine_04_FkCtrl"
+                    ]
+                ]
+            },
+            "ik": {
+                "Arm_00": [
+                    [
+                        "|Group|Controls|IkSystem|lowerarm_r_PoleCtrl",
+                        "|Group|Controls|IkSystem|hand_r_IkCtrl"
+                    ],
+                    [
+                        "|Group|Controls|IkSystem|lowerarm_l_PoleCtrl",
+                        "|Group|Controls|IkSystem|hand_l_IkCtrl"
+                    ]
+                ],
+                "Leg_00": [
+                    [
+                        "|Group|Controls|IkSystem|calf_r_PoleCtrl",
+                        "|Group|Controls|IkSystem|foot_r_IkCtrl"
+                    ],
+                    [
+                        "|Group|Controls|IkSystem|calf_l_PoleCtrl",
+                        "|Group|Controls|IkSystem|foot_l_IkCtrl"
+                    ]
+                ],
+                "Spine_00": [
+                    [
+                        "|Group|Controls|IkSystem|pelvis00_IkCtrl",
+                        "|Group|Controls|IkSystem|pelvis01_IkCtrl",
+                        "|Group|Controls|IkSystem|pelvis02_IkCtrl"
+                    ]
+                ]
+            },
+            "ikfk": {
+                "Arm_00": [
+                    [
+                        "|Group|Controls|IkfkSystem|upperarm_r_IkfkCtrl"
+                    ],
+                    [
+                        "|Group|Controls|IkfkSystem|upperarm_l_IkfkCtrl"
+                    ]
+                ],
+                "Leg_00": [
+                    [
+                        "|Group|Controls|IkfkSystem|thigh_r_IkfkCtrl"
+                    ],
+                    [
+                        "|Group|Controls|IkfkSystem|thigh_l_IkfkCtrl"
+                    ]
+                ],
+                "Spine_00": [
+                    [
+                        "|Group|Controls|IkfkSystem|spine_02_IkfkCtrl"
+                    ]
+                ]
+            },
+            "hand": {
+                "Hand_00": [
+                    [
+                        "|Group|Controls|FkSystem|hand_r_SpreadCurlCtrl"
+                    ],
+                    [
+                        "|Group|Controls|FkSystem|hand_l_SpreadCurlCtrl"
+                    ]
+                ]
+            },
+            "curve": {
+                "Spine_00": [
+                    [
+                        "|Group|DrivingSystem|SplineDriver|pelvis_IkEpCrv"
+                    ]
+                ]
+            }
+        }
+    },
+    "dog": {
+        "Tail_00": [
+            "|Group|Skeleton|DeformJoints|pelvis|tail_01",
+            "|Group|Skeleton|DeformJoints|pelvis|tail_01|tail_02",
+            "|Group|Skeleton|DeformJoints|pelvis|tail_01|tail_02|tail_03",
+            "|Group|Skeleton|DeformJoints|pelvis|tail_01|tail_02|tail_03|tail_04",
+            "|Group|Skeleton|DeformJoints|pelvis|tail_01|tail_02|tail_03|tail_04|tail_05",
+            "|Group|Skeleton|DeformJoints|pelvis|tail_01|tail_02|tail_03|tail_04|tail_05|tail_06",
+            "|Group|Skeleton|DeformJoints|pelvis|tail_01|tail_02|tail_03|tail_04|tail_05|tail_06|tail_07"
+        ],
+        "Leg_00": [
+            "|Group|Skeleton|DeformJoints|pelvis|thigh_r",
+            "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r",
+            "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r|foot_r"
+        ],
+        "Spine_00": [
+            "|Group|Skeleton|DeformJoints|pelvis",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05"
+        ],
+        "Arm_00": [
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r"
+        ],
+        "Hand_00": [
+            [
+                "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r|foot_r|ring_metacarpal_r",
+                "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r|foot_r|ring_metacarpal_r|ring_01_r",
+                "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r|foot_r|ring_metacarpal_r|ring_01_r|ring_02_r"
+            ],
+            [
+                "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r|foot_r|middle_metacarpal_r",
+                "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r|foot_r|middle_metacarpal_r|middle_01_r",
+                "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r|foot_r|middle_metacarpal_r|middle_01_r|middle_02_r"
+            ],
+            [
+                "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r|foot_r|index_metacarpal_r",
+                "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r|foot_r|index_metacarpal_r|index_01_r",
+                "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r|foot_r|index_metacarpal_r|index_01_r|index_02_r"
+            ],
+            [
+                "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r|foot_r|thumb_01_r",
+                "|Group|Skeleton|DeformJoints|pelvis|thigh_r|calf_r|foot_r|thumb_01_r|thumb_02_r"
+            ]
+        ],
+        "Neck_00": [
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|neck_01",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|neck_01|neck_02",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|neck_01|neck_02|neck_03",
+            "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|neck_01|neck_02|neck_03|head"
+        ],
+        "Hand_01": [
+            [
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|pinky_metacarpal_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|pinky_metacarpal_r|pinky_01_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|pinky_metacarpal_r|pinky_01_r|pinky_02_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|pinky_metacarpal_r|pinky_01_r|pinky_02_r|pinky_03_r"
+            ],
+            [
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|ring_metacarpal_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|ring_metacarpal_r|ring_01_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|ring_metacarpal_r|ring_01_r|ring_02_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|ring_metacarpal_r|ring_01_r|ring_02_r|ring_03_r"
+            ],
+            [
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|middle_metacarpal_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|middle_metacarpal_r|middle_01_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|middle_metacarpal_r|middle_01_r|middle_02_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|middle_metacarpal_r|middle_01_r|middle_02_r|middle_03_r"
+            ],
+            [
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|index_metacarpal_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|index_metacarpal_r|index_01_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|index_metacarpal_r|index_01_r|index_02_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|index_metacarpal_r|index_01_r|index_02_r|index_03_r"
+            ],
+            [
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|thumb_01_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|thumb_01_r|thumb_02_r",
+                "|Group|Skeleton|DeformJoints|pelvis|spine_01|spine_02|spine_03|spine_04|spine_05|clavicle_r|upperarm_r|lowerarm_r|hand_r|thumb_01_r|thumb_02_r|thumb_03_r"
+            ]
+        ],
+        "Main Mesh_00": [
+            "|Group|Mesh|lod_vh"
+        ],
+        "scale": 2.5,
+        "ctrls": {
+            "fk": {
+                "root": [
+                    "|Group|Controls|RootSystem|RootCtrl"
+                ],
+                "Leg_00": [
+                    [
+                        "|Group|Controls|FkSystem|thigh_r_FkCtrl",
+                        "|Group|Controls|FkSystem|thigh_r_FkCtrl|calf_r_FkCtrl",
+                        "|Group|Controls|FkSystem|thigh_r_FkCtrl|calf_r_FkCtrl|foot_r_FkCtrl"
+                    ],
+                    [
+                        "|Group|Controls|FkSystem|thigh_l_FkCtrl",
+                        "|Group|Controls|FkSystem|thigh_l_FkCtrl|calf_l_FkCtrl",
+                        "|Group|Controls|FkSystem|thigh_l_FkCtrl|calf_l_FkCtrl|foot_l_FkCtrl"
+                    ]
+                ],
+                "Spine_00": [
+                    [
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl|tail_05_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl|tail_05_FkCtrl|tail_04_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl|tail_05_FkCtrl|tail_04_FkCtrl|tail_03_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl|tail_05_FkCtrl|tail_04_FkCtrl|tail_03_FkCtrl|tail_02_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl|tail_05_FkCtrl|tail_04_FkCtrl|tail_03_FkCtrl|tail_02_FkCtrl|tail_01_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl|tail_05_FkCtrl|tail_04_FkCtrl|tail_03_FkCtrl|tail_02_FkCtrl|tail_01_FkCtrl|pelvis_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl|tail_05_FkCtrl|tail_04_FkCtrl|tail_03_FkCtrl|tail_02_FkCtrl|tail_01_FkCtrl|pelvis_FkCtrl|spine_01_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl|tail_05_FkCtrl|tail_04_FkCtrl|tail_03_FkCtrl|tail_02_FkCtrl|tail_01_FkCtrl|pelvis_FkCtrl|spine_01_FkCtrl|spine_02_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl|tail_05_FkCtrl|tail_04_FkCtrl|tail_03_FkCtrl|tail_02_FkCtrl|tail_01_FkCtrl|pelvis_FkCtrl|spine_01_FkCtrl|spine_02_FkCtrl|spine_03_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl|tail_05_FkCtrl|tail_04_FkCtrl|tail_03_FkCtrl|tail_02_FkCtrl|tail_01_FkCtrl|pelvis_FkCtrl|spine_01_FkCtrl|spine_02_FkCtrl|spine_03_FkCtrl|spine_04_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl|tail_05_FkCtrl|tail_04_FkCtrl|tail_03_FkCtrl|tail_02_FkCtrl|tail_01_FkCtrl|pelvis_FkCtrl|spine_01_FkCtrl|spine_02_FkCtrl|spine_03_FkCtrl|spine_04_FkCtrl|spine_05_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl|tail_05_FkCtrl|tail_04_FkCtrl|tail_03_FkCtrl|tail_02_FkCtrl|tail_01_FkCtrl|pelvis_FkCtrl|spine_01_FkCtrl|spine_02_FkCtrl|spine_03_FkCtrl|spine_04_FkCtrl|spine_05_FkCtrl|neck_01_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl|tail_05_FkCtrl|tail_04_FkCtrl|tail_03_FkCtrl|tail_02_FkCtrl|tail_01_FkCtrl|pelvis_FkCtrl|spine_01_FkCtrl|spine_02_FkCtrl|spine_03_FkCtrl|spine_04_FkCtrl|spine_05_FkCtrl|neck_01_FkCtrl|neck_02_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl|tail_05_FkCtrl|tail_04_FkCtrl|tail_03_FkCtrl|tail_02_FkCtrl|tail_01_FkCtrl|pelvis_FkCtrl|spine_01_FkCtrl|spine_02_FkCtrl|spine_03_FkCtrl|spine_04_FkCtrl|spine_05_FkCtrl|neck_01_FkCtrl|neck_02_FkCtrl|neck_03_FkCtrl",
+                        "|Group|Controls|FkSystem|tail_07_FkCtrl|tail_06_FkCtrl|tail_05_FkCtrl|tail_04_FkCtrl|tail_03_FkCtrl|tail_02_FkCtrl|tail_01_FkCtrl|pelvis_FkCtrl|spine_01_FkCtrl|spine_02_FkCtrl|spine_03_FkCtrl|spine_04_FkCtrl|spine_05_FkCtrl|neck_01_FkCtrl|neck_02_FkCtrl|neck_03_FkCtrl|head_FkCtrl"
+                    ]
+                ],
+                "Arm_00": [
+                    [
+                        "|Group|Controls|FkSystem|clavicle_r_FkCtrl",
+                        "|Group|Controls|FkSystem|clavicle_r_FkCtrl|upperarm_r_FkCtrl",
+                        "|Group|Controls|FkSystem|clavicle_r_FkCtrl|upperarm_r_FkCtrl|lowerarm_r_FkCtrl",
+                        "|Group|Controls|FkSystem|clavicle_r_FkCtrl|upperarm_r_FkCtrl|lowerarm_r_FkCtrl|hand_r_FkCtrl"
+                    ],
+                    [
+                        "|Group|Controls|FkSystem|clavicle_l_FkCtrl",
+                        "|Group|Controls|FkSystem|clavicle_l_FkCtrl|upperarm_l_FkCtrl",
+                        "|Group|Controls|FkSystem|clavicle_l_FkCtrl|upperarm_l_FkCtrl|lowerarm_l_FkCtrl",
+                        "|Group|Controls|FkSystem|clavicle_l_FkCtrl|upperarm_l_FkCtrl|lowerarm_l_FkCtrl|hand_l_FkCtrl"
+                    ]
+                ],
+                "Hand_00": [
+                    [
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|ring_01_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|ring_01_r_FkCtrl|ring_02_r_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|middle_01_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|middle_01_r_FkCtrl|middle_02_r_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|index_01_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|index_01_r_FkCtrl|index_02_r_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|thumb_01_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_r_FkCtrlGrp|thumb_01_r_FkCtrl|thumb_02_r_FkCtrl"
+                        ]
+                    ],
+                    [
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|ring_01_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|ring_01_l_FkCtrl|ring_02_l_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|middle_01_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|middle_01_l_FkCtrl|middle_02_l_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|index_01_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|index_01_l_FkCtrl|index_02_l_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|thumb_01_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_00_l_FkCtrlGrp|thumb_01_l_FkCtrl|thumb_02_l_FkCtrl"
+                        ]
+                    ]
+                ],
+                "Hand_01": [
+                    [
+                        [
+                            "|Group|Controls|FkSystem|Hand_01_r_FkCtrlGrp|pinky_01_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_r_FkCtrlGrp|pinky_01_r_FkCtrl|pinky_02_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_r_FkCtrlGrp|pinky_01_r_FkCtrl|pinky_02_r_FkCtrl|pinky_03_r_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_01_r_FkCtrlGrp|ring_01_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_r_FkCtrlGrp|ring_01_r_FkCtrl|ring_02_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_r_FkCtrlGrp|ring_01_r_FkCtrl|ring_02_r_FkCtrl|ring_03_r_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_01_r_FkCtrlGrp|middle_01_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_r_FkCtrlGrp|middle_01_r_FkCtrl|middle_02_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_r_FkCtrlGrp|middle_01_r_FkCtrl|middle_02_r_FkCtrl|middle_03_r_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_01_r_FkCtrlGrp|index_01_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_r_FkCtrlGrp|index_01_r_FkCtrl|index_02_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_r_FkCtrlGrp|index_01_r_FkCtrl|index_02_r_FkCtrl|index_03_r_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_01_r_FkCtrlGrp|thumb_01_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_r_FkCtrlGrp|thumb_01_r_FkCtrl|thumb_02_r_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_r_FkCtrlGrp|thumb_01_r_FkCtrl|thumb_02_r_FkCtrl|thumb_03_r_FkCtrl"
+                        ]
+                    ],
+                    [
+                        [
+                            "|Group|Controls|FkSystem|Hand_01_l_FkCtrlGrp|pinky_01_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_l_FkCtrlGrp|pinky_01_l_FkCtrl|pinky_02_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_l_FkCtrlGrp|pinky_01_l_FkCtrl|pinky_02_l_FkCtrl|pinky_03_l_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_01_l_FkCtrlGrp|ring_01_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_l_FkCtrlGrp|ring_01_l_FkCtrl|ring_02_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_l_FkCtrlGrp|ring_01_l_FkCtrl|ring_02_l_FkCtrl|ring_03_l_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_01_l_FkCtrlGrp|middle_01_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_l_FkCtrlGrp|middle_01_l_FkCtrl|middle_02_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_l_FkCtrlGrp|middle_01_l_FkCtrl|middle_02_l_FkCtrl|middle_03_l_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_01_l_FkCtrlGrp|index_01_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_l_FkCtrlGrp|index_01_l_FkCtrl|index_02_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_l_FkCtrlGrp|index_01_l_FkCtrl|index_02_l_FkCtrl|index_03_l_FkCtrl"
+                        ],
+                        [
+                            "|Group|Controls|FkSystem|Hand_01_l_FkCtrlGrp|thumb_01_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_l_FkCtrlGrp|thumb_01_l_FkCtrl|thumb_02_l_FkCtrl",
+                            "|Group|Controls|FkSystem|Hand_01_l_FkCtrlGrp|thumb_01_l_FkCtrl|thumb_02_l_FkCtrl|thumb_03_l_FkCtrl"
+                        ]
+                    ]
+                ]
+            },
+            "ik": {
+                "Leg_00": [
+                    [
+                        "|Group|Controls|IkSystem|calf_r_PoleCtrl",
+                        "|Group|Controls|IkSystem|foot_r_IkCtrl"
+                    ],
+                    [
+                        "|Group|Controls|IkSystem|calf_l_PoleCtrl",
+                        "|Group|Controls|IkSystem|foot_l_IkCtrl"
+                    ]
+                ],
+                "Spine_00": [
+                    [
+                        "|Group|Controls|IkSystem|tail_0700_IkCtrl",
+                        "|Group|Controls|IkSystem|tail_0701_IkCtrl",
+                        "|Group|Controls|IkSystem|tail_0702_IkCtrl",
+                        "|Group|Controls|IkSystem|tail_0703_IkCtrl",
+                        "|Group|Controls|IkSystem|tail_0704_IkCtrl",
+                        "|Group|Controls|IkSystem|tail_0705_IkCtrl",
+                        "|Group|Controls|IkSystem|tail_0706_IkCtrl"
+                    ]
+                ],
+                "Arm_00": [
+                    [
+                        "|Group|Controls|IkSystem|lowerarm_r_PoleCtrl",
+                        "|Group|Controls|IkSystem|hand_r_IkCtrl"
+                    ],
+                    [
+                        "|Group|Controls|IkSystem|lowerarm_l_PoleCtrl",
+                        "|Group|Controls|IkSystem|hand_l_IkCtrl"
+                    ]
+                ]
+            },
+            "ikfk": {
+                "Leg_00": [
+                    [
+                        "|Group|Controls|IkfkSystem|thigh_r_IkfkCtrl"
+                    ],
+                    [
+                        "|Group|Controls|IkfkSystem|thigh_l_IkfkCtrl"
+                    ]
+                ],
+                "Spine_00": [
+                    [
+                        "|Group|Controls|IkfkSystem|tail_05_IkfkCtrl"
+                    ]
+                ],
+                "Arm_00": [
+                    [
+                        "|Group|Controls|IkfkSystem|upperarm_r_IkfkCtrl"
+                    ],
+                    [
+                        "|Group|Controls|IkfkSystem|upperarm_l_IkfkCtrl"
+                    ]
+                ]
+            },
+            "hand": {
+                "Hand_00": [
+                    [
+                        "|Group|Controls|FkSystem|foot_r_SpreadCurlCtrl"
+                    ],
+                    [
+                        "|Group|Controls|FkSystem|foot_l_SpreadCurlCtrl"
+                    ]
+                ],
+                "Hand_01": [
+                    [
+                        "|Group|Controls|FkSystem|hand_r_SpreadCurlCtrl"
+                    ],
+                    [
+                        "|Group|Controls|FkSystem|hand_l_SpreadCurlCtrl"
+                    ]
+                ]
+            },
+            "curve": {
+                "Spine_00": [
+                    [
+                        "|Group|DrivingSystem|SplineDriver|tail_07_IkEpCrv"
+                    ]
+                ]
+            }
+        }
+    }
+}
